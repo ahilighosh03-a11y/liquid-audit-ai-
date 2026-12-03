@@ -338,7 +338,7 @@ LIQUID AUDIT AI aims to evolve into an intelligent financial auditing platform c
 
 ## 👨‍💻 Author
 
-**Aryan Gupta**
+**Ahili Ghosh**
 
 AI/ML Project — **LIQUID AUDIT AI**
 
